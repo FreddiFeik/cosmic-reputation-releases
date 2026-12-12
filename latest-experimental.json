@@ -2,10 +2,21 @@
   "schema": 1,
   "product": "cosmic-reputation",
   "channel": "experimental",
-  "published": false,
-  "version_name": "",
-  "version_code": 0,
-  "tag": "",
-  "changelog": "",
-  "assets": {}
+  "published": true,
+  "version_name": "0.1.0-alpha.5",
+  "version_code": 8,
+  "tag": "experimental-build-8",
+  "changelog": "Публичная тестовая alpha.5: кольца Рейлгана, красные снаряды, освоение героев, новое меню, пять минут волн и усиленный босс.",
+  "assets": {
+    "android": {
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-8/CosmicRePutation.apk",
+      "size": 56154026,
+      "sha256": "6a6f858f37ac4418b9a2510e16c9dfa8d2720a9e8ae10c3fc0de643259c83143"
+    },
+    "windows": {
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-8/CosmicRePutation-Windows.zip",
+      "size": 32200972,
+      "sha256": "b7ed5a2e694f88bef9c9b8380365ae18e3f8ee1c06d75fffb40d289b08678147"
+    }
+  }
 }
