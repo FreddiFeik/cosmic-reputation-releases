@@ -3,20 +3,20 @@
   "product": "cosmic-reputation",
   "channel": "experimental",
   "published": true,
-  "version_name": "0.1.0-alpha.7",
-  "version_code": 12,
-  "tag": "experimental-build-12",
-  "changelog": "Alpha.7 — проверка глобальных систем. Новый интерфейс и закреплённый запуск, более плавная кривая опыта, Эгида до контакта и Рейлган по сохранённому направлению взгляда. Характеристики, четыре энергии и теги эффектов, боевая статистика, глобальное древо с осколками и базовым пулом, универсальные испытания. Инквизил остаётся единственным героем для проверки систем. Сохранения мигрируют без потери освоения и оружия. Проверьте обновление из alpha.6.1; при необходимости установите APK поверх текущей версии без удаления приложения.",
+  "version_name": "0.1.0-alpha.7.1",
+  "version_code": 13,
+  "tag": "experimental-build-13",
+  "changelog": "Alpha.7.1 — полировка глобальных систем. Компактный HUD, иконки навыков в паузе, улучшенная сенсорная прокрутка и читаемость боевых предупреждений, указатель босса за экраном. Переназначаемые клавиши ПК и опциональный независимый взгляд мышью. Визуальное глобальное древо, отдельный базовый пул, история последних 20 завершённых забегов и сохранённые боевые отчёты. Обучение XP перенесено в глобальное развитие с миграцией прежних рангов; запасной XP сундуков масштабируется. Исправлен запуск системного установщика Android; требуется проверка на устройстве. Устанавливайте APK поверх текущего приложения, не удаляя сохранения. Второй герой пока не добавлен.",
   "assets": {
     "android": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-12/CosmicRePutation.apk",
-      "size": 56296380,
-      "sha256": "075f04b510b42b7e0244377155de99747246f268ea5383325d1036c77d58208d"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-13/CosmicRePutation.apk",
+      "size": 56321644,
+      "sha256": "cad407d6d2179092f44a365bdc7712b1c702bb0a9dcedacae40ceb7f6af3e95e"
     },
     "windows": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-12/CosmicRePutation-Windows.zip",
-      "size": 32309256,
-      "sha256": "43c6fd50c60197f250fd45892ca11cb5744a6cb0ceaadf47426ddad539b9ec25"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-13/CosmicRePutation-Windows.zip",
+      "size": 32330126,
+      "sha256": "db5fa0a1b5463e41afeef50b9885331f8acc14c9739e533a91054d4e763aec5e"
     }
   }
 }
