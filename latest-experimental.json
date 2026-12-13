@@ -3,20 +3,20 @@
   "product": "cosmic-reputation",
   "channel": "experimental",
   "published": true,
-  "version_name": "0.1.0-alpha.6",
-  "version_code": 10,
-  "tag": "experimental-build-10",
-  "changelog": "Alpha.6: Эгида, пять рангов индивидуальных навыков, крупные кольца, постоянное развитие, элита, сундуки, расходники, управление выбором и поворот экрана.",
+  "version_name": "0.1.0-alpha.6.1",
+  "version_code": 11,
+  "tag": "experimental-build-11",
+  "changelog": "Технический патч alpha.6.1: исправление запуска системного установщика Android, сохранение проверенного APK при повторной проверке, повтор установки без скачивания и диагностические сообщения. Игровой баланс без изменений. Установите этот патч вручную поверх текущей версии, не удаляя приложение.",
   "assets": {
     "android": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-10/CosmicRePutation.apk",
-      "size": 56211392,
-      "sha256": "8cd1f0cca2a696ca4245bc5effd9d4b9299abbcbc1e831a62a85bcc6447eb3e2"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-11/CosmicRePutation.apk",
+      "size": 56215488,
+      "sha256": "181d10597bc43c317e39e5b690ad80c2d3e9b1f2705ff5c9c6c4bcbb50c4ae59"
     },
     "windows": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-10/CosmicRePutation-Windows.zip",
-      "size": 32240450,
-      "sha256": "9841db3994d40f1c4f5ae0fb9d7c590406bfca68cba5eac0941fa89f63d2bf7c"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-11/CosmicRePutation-Windows.zip",
+      "size": 32241323,
+      "sha256": "aa31b071392b0eedd7ff75cfc6e3af9025045de3a592e9b5cdd2fd8f2d717a16"
     }
   }
 }
