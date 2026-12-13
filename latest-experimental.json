@@ -3,20 +3,20 @@
   "product": "cosmic-reputation",
   "channel": "experimental",
   "published": true,
-  "version_name": "0.1.0-alpha.5",
-  "version_code": 8,
-  "tag": "experimental-build-8",
-  "changelog": "Публичная тестовая alpha.5: кольца Рейлгана, красные снаряды, освоение героев, новое меню, пять минут волн и усиленный босс.",
+  "version_name": "0.1.0-alpha.6",
+  "version_code": 10,
+  "tag": "experimental-build-10",
+  "changelog": "Alpha.6: Эгида, пять рангов индивидуальных навыков, крупные кольца, постоянное развитие, элита, сундуки, расходники, управление выбором и поворот экрана.",
   "assets": {
     "android": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-8/CosmicRePutation.apk",
-      "size": 56154026,
-      "sha256": "6a6f858f37ac4418b9a2510e16c9dfa8d2720a9e8ae10c3fc0de643259c83143"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-10/CosmicRePutation.apk",
+      "size": 56211392,
+      "sha256": "8cd1f0cca2a696ca4245bc5effd9d4b9299abbcbc1e831a62a85bcc6447eb3e2"
     },
     "windows": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-8/CosmicRePutation-Windows.zip",
-      "size": 32200972,
-      "sha256": "b7ed5a2e694f88bef9c9b8380365ae18e3f8ee1c06d75fffb40d289b08678147"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-10/CosmicRePutation-Windows.zip",
+      "size": 32240450,
+      "sha256": "9841db3994d40f1c4f5ae0fb9d7c590406bfca68cba5eac0941fa89f63d2bf7c"
     }
   }
 }
