@@ -3,20 +3,20 @@
   "product": "cosmic-reputation",
   "channel": "experimental",
   "published": true,
-  "version_name": "0.1.0-alpha.7.1",
-  "version_code": 13,
-  "tag": "experimental-build-13",
-  "changelog": "Alpha.7.1 — полировка глобальных систем. Компактный HUD, иконки навыков в паузе, улучшенная сенсорная прокрутка и читаемость боевых предупреждений, указатель босса за экраном. Переназначаемые клавиши ПК и опциональный независимый взгляд мышью. Визуальное глобальное древо, отдельный базовый пул, история последних 20 завершённых забегов и сохранённые боевые отчёты. Обучение XP перенесено в глобальное развитие с миграцией прежних рангов; запасной XP сундуков масштабируется. Исправлен запуск системного установщика Android; требуется проверка на устройстве. Устанавливайте APK поверх текущего приложения, не удаляя сохранения. Второй герой пока не добавлен.",
+  "version_name": "0.1.0-alpha.8",
+  "version_code": 14,
+  "tag": "experimental-build-14",
+  "changelog": "Alpha 8 — Эфрисфея и Пути\n\n- В «Персонажах» доступна Эфрисфея, Лансер Пути Изобилия. Она начинает забег с Сивампом. Биомансия, Энергетический индуктор и Злопамятное тело открываются при повышении уровня.\n- Изобилие усиливает лечение от навыков. У Инквизила Дар Освоения усиливает первую выбранную индивидуальную способность на новой арене. Посещения учитываются отдельно для каждого героя, даже после выхода из забега.\n- В бою с несколькими противниками кулаки и копьё могут продолжить атаку серией. В паузе доступны сведения о запомненных расходниках и их перезарядке.\n- Обновлены полноэкранное меню, масштабируемое древо развития, предупреждения об атаках и индикаторы босса. Интерфейс учитывает широкие экраны и вырезы дисплея.\n\nНа Android установите APK поверх текущей версии, не удаляя приложение. На Windows распакуйте архив целиком и оставьте EXE и PCK в одной папке. Облик Эфрисфеи и баланс пока тестовые.",
   "assets": {
     "android": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-13/CosmicRePutation.apk",
-      "size": 56321644,
-      "sha256": "cad407d6d2179092f44a365bdc7712b1c702bb0a9dcedacae40ceb7f6af3e95e"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-14/CosmicRePutation.apk",
+      "size": 56396774,
+      "sha256": "97e1af22d7825700ba9bde46f169a1a575eb94b52c960b595c154ee8a46e6c75"
     },
     "windows": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-13/CosmicRePutation-Windows.zip",
-      "size": 32330126,
-      "sha256": "db5fa0a1b5463e41afeef50b9885331f8acc14c9739e533a91054d4e763aec5e"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-14/CosmicRePutation-Windows.zip",
+      "size": 32376816,
+      "sha256": "a96af07c8228a2906f601d04aed0ebb823770279c91a38ca94c606be1f26cb03"
     }
   }
 }
