@@ -3,20 +3,20 @@
   "product": "cosmic-reputation",
   "channel": "experimental",
   "published": true,
-  "version_name": "0.1.0-alpha.12",
-  "version_code": 18,
-  "tag": "experimental-build-18",
-  "changelog": "0.1.0-alpha.12\n- Универсальное древо Маны: 26 узлов, индивидуальный прогресс и выбор техник перед забегом.\n- Люциан — Берсерк. Поле трости и Увядающая аура следуют за героем; рой моли накладывает дебафф без урона. Теневой приговор ждёт попадания роя.\n- Дар Радости: Маскарад и Аплодисменты. Классовые навыки: Безумное усиление и Безумное владение оружием.\n- Жертва Жизненной энергии на ПК: Q по умолчанию, клавиша переназначается в настройках.\n- Баланс предварительный. Проверка на устройствах предстоит.",
+  "version_name": "0.1.0-alpha.13",
+  "version_code": 19,
+  "tag": "experimental-build-19",
+  "changelog": "0.1.0-alpha.13 — Экспедиция в Пустошах\n- Три ветви специализации каждого героя, до шести возвращаемых очков; оружие до V ранга.\n- Молния Инквизила и Тьма Люциана, три базовых заклинания Маны. Эфрисфея использует Жизненную энергию.\n- Девять эволюций личных способностей за печати с III ранга, девять артефактов и семь встреч.\n- Шесть боевых ролей врагов, обвалы Тарана, улучшения Сивампа и Люциана.\n- Карты развития энергий, улучшения анимаций, интерфейса и боевого отчёта.\n- Опциональная локальная диагностика FPS через Пауза → Экспедиция.\n- Баланс и производительность на устройствах требуют плейтеста. Обновляйте поверх установленной игры, не удаляя сохранения.",
   "assets": {
     "android": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-18/CosmicRePutation.apk",
-      "size": 56635067,
-      "sha256": "bf477621af618b943b3149da27e54994129ab6321fcacb837fd898bd8c5b0355"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-19/CosmicRePutation.apk",
+      "size": 56707319,
+      "sha256": "099296218c89fada1809885a59bdb9bd87f8c9bf9f24f83ef11bb4c9e2a52585"
     },
     "windows": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-18/CosmicRePutation-Windows.zip",
-      "size": 32578164,
-      "sha256": "bbe322f7c63fd5944afa69878f64ba1e935897070c5c2716903000cb7e82243b"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-19/CosmicRePutation-Windows.zip",
+      "size": 32640577,
+      "sha256": "a295f1eb987faa040477e5a531971c5168d43f11cf37381179ceaa7774040c87"
     }
   }
 }
