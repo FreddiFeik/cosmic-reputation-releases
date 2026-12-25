@@ -3,20 +3,20 @@
   "product": "cosmic-reputation",
   "channel": "experimental",
   "published": true,
-  "version_name": "0.1.0-alpha.14",
-  "version_code": 20,
-  "tag": "experimental-build-20",
-  "changelog": "Cosmic RePutation · Альфа 14 — Закаулки Империи\n\n• Нажмите на название карты над героями для выбора Империи, сложности «Ветеран» и модификаторов. В Империи выживите пять минут и победите Префекта.\n• Восемь событий на двух картах, шесть свойств противников и объекты окружения. Касайтесь ящиков с припасами и уходите из красных кругов.\n• Новая навигация главного меню, атлас открытий, девять испытаний героев и редкие усиления. До двух легендарных карточек за забег.\n• Отдельные ветки навыков Маны и Жизненной энергии. Стихии Молнии и Тьмы работают с Маной. Общий прогресс классов и Путей.\n• Первое очко энергии теперь можно получить за 90 секунд или 50 убийств. Новые записи атласа сохраняются после завершения забега.",
+  "version_name": "0.1.0-alpha.15",
+  "version_code": 22,
+  "tag": "experimental-build-22",
+  "changelog": "Cosmic RePutation · Альфа 15 — Тройной разгон\n\n• Инквизил получил пиксельные анимации движения, ударов Эгидой, уклонения, защиты и вызова колец. Атака имеет приоритет над жестом.\n• Рейлган разгоняет героя, врагов и снаряды через цепочку до трёх колец. Каждое последующее кольцо увеличивает скорость на 35% и добавляет 15% базового урона финальному взрыву.\n• Снаряд, клинок и барьер Маны получили новые эффекты. У Инквизила видны разряды Молнии. Способности по-прежнему открываются в древе.\n• Появились сигналы лечения, усиления, контроля, критического попадания, повышения уровня и эволюции.\n• Обновлены главное меню, панели, карточки и боевые шкалы. В Пустошах изменены песок, скалы и растительность. Маршруты и коллизии сохранены.",
   "assets": {
     "android": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-20/CosmicRePutation.apk",
-      "size": 56793631,
-      "sha256": "3b287ee5c83c8d6ec0b301fd994561e79721792690bc2045a1f1dbaf1c911d75"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-22/CosmicRePutation.apk",
+      "size": 57675434,
+      "sha256": "c730a931bfe1ee0660832d3d39e2dfc1e45d64ccef44ff45c665ab1511a4d9a2"
     },
     "windows": {
-      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-20/CosmicRePutation-Windows.zip",
-      "size": 32701381,
-      "sha256": "5fe31a7b7cf5c86a61f49c8ea3a0e4d9ed89845d3cdc4269761d08b77610fdf3"
+      "url": "https://github.com/FreddiFeik/cosmic-reputation-releases/releases/download/experimental-build-22/CosmicRePutation-Windows.zip",
+      "size": 33561142,
+      "sha256": "7279b637dd4927e807fddf527061c5c331fdc6b6b25fa11d010a4b4af3f36f40"
     }
   }
 }
